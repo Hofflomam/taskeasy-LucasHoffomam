@@ -13,6 +13,7 @@ public class main {
         System.out.println("Beem vindo ao sistema TeskEasy");
         System.out.println("1 - Cadastrar tarefa");
         System.out.println("2 - Listar tarefas");
+        System.out.println("3 - Deletar tarefa");
     }
     
 }
