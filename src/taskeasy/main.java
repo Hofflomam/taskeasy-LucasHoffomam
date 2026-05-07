@@ -11,5 +11,8 @@ package taskeasy;
 public class main {
     public static void main(String[] args){
         System.out.println("Beem vindo ao sistema TeskEasy");
+        System.out.println("1 - Cadastrar tarefa");
+        System.out.println("2 - Listar tarefas");
     }
+    
 }
